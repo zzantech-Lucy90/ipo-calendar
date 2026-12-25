@@ -1,12 +1,57 @@
 {
- "generated_at": "2026-12-21",
- "count": 191,
+ "generated_at": "2026-12-25",
+ "count": 193,
  "sources": {
   "KIND": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain",
   "38커뮤니케이션": "http://www.38.co.kr/html/fund/",
   "DART": "https://opendart.fss.or.kr/"
  },
  "items": [
+  {
+   "name": "바이다",
+   "code": "489620",
+   "market": "코스닥",
+   "status": "청약예정",
+   "industry": "그 외 기타 전자부품 제조업",
+   "ceo": "김병성",
+   "company_class": "중소일반",
+   "address": "서울특별시 중구 한강대로 416(남대문로 5가, 서울스퀘어) 10층",
+   "homepage": "www.bydasensor.com",
+   "revenue": 14432000000,
+   "net_income": -3951000000,
+   "capital": 1388000000,
+   "par_value": 100,
+   "shares_offered": 2200000,
+   "offer_structure": "신주모집 : 2,200,000 주 (100%)",
+   "band_low": 7000,
+   "band_high": 9000,
+   "offer_amount": 15400000000,
+   "underwriters": [
+    "NH투자증권"
+   ],
+   "bookbuilding_from": "2027-01-25",
+   "bookbuilding_to": "2027-01-29",
+   "subscription_from": "2027-02-02",
+   "subscription_to": "2027-02-03",
+   "payment_date": "2027-02-05",
+   "refund_date": "2027-02-05",
+   "allocation": {
+    "institutional": {
+     "shares": 1540000,
+     "pct": null
+    },
+    "retail": {
+     "shares": 550000,
+     "pct": null
+    }
+   },
+   "key": "바이다",
+   "sources": {
+    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2367"
+   },
+   "dday": 39,
+   "has_official": false
+  },
   {
    "name": "범한메카텍",
    "code": "370850",
@@ -55,7 +100,7 @@
    "sources": {
     "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2364"
    },
-   "dday": 35,
+   "dday": 31,
    "has_official": false
   },
   {
@@ -103,8 +148,53 @@
     "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2348",
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
-   "dday": 31,
+   "dday": 27,
    "has_official": true
+  },
+  {
+   "name": "비앤비코리아",
+   "code": "219730",
+   "market": "코스닥",
+   "status": "청약예정",
+   "industry": "화장품 제조업",
+   "ceo": "함봉춘",
+   "company_class": "중소일반",
+   "address": "인천광역시 서구 도담로 176-4 (오류동,(주)비앤비코리아)",
+   "homepage": "www.bnbkorea.co.kr",
+   "revenue": 141169000000,
+   "net_income": 21406000000,
+   "capital": 2634000000,
+   "par_value": 500,
+   "shares_offered": 2053000,
+   "offer_structure": "신주모집 : 933,000 주 (45.45%) \n\t/   구주매출 : 1,120,000 주 (54.55%)",
+   "band_low": 60000,
+   "band_high": 70000,
+   "offer_amount": 123180000000,
+   "underwriters": [
+    "미래에셋증권"
+   ],
+   "bookbuilding_from": "2027-01-12",
+   "bookbuilding_to": "2027-01-18",
+   "subscription_from": "2027-01-21",
+   "subscription_to": "2027-01-22",
+   "payment_date": "2027-01-26",
+   "refund_date": "2027-01-26",
+   "allocation": {
+    "institutional": {
+     "shares": 1437100,
+     "pct": null
+    },
+    "retail": {
+     "shares": 513250,
+     "pct": null
+    }
+   },
+   "key": "비앤비코리아",
+   "sources": {
+    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2368"
+   },
+   "dday": 27,
+   "has_official": false
   },
   {
    "name": "이나인페이",
@@ -151,7 +241,7 @@
    "sources": {
     "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2361"
    },
-   "dday": 29,
+   "dday": 25,
    "has_official": false
   },
   {
@@ -197,7 +287,7 @@
    "sources": {
     "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2360"
    },
-   "dday": 28,
+   "dday": 24,
    "has_official": false
   },
   {
@@ -247,7 +337,7 @@
    "sources": {
     "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2366"
    },
-   "dday": 23,
+   "dday": 19,
    "has_official": false
   },
   {
@@ -290,7 +380,7 @@
    "sources": {
     "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2365"
    },
-   "dday": 21,
+   "dday": 17,
    "has_official": false
   },
   {
@@ -338,77 +428,13 @@
     "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2363",
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
-   "dday": 8,
-   "has_official": true
-  },
-  {
-   "name": "엠디에스코리아",
-   "code": "0159M0",
-   "market": "코스닥",
-   "status": "상장대기",
-   "industry": "기타 식료품 제조업",
-   "ceo": "문동준",
-   "company_class": "중소일반",
-   "address": "경기 파주시 파주읍 파주읍 가마울길 212-17",
-   "homepage": "mdskorea.co.kr",
-   "revenue": 97972000000,
-   "net_income": 6512000000,
-   "capital": 2500000000,
-   "par_value": 500,
-   "shares_offered": 2250000,
-   "offer_structure": "신주모집 : 2,000,000 주 (88.89%) \n\t/   구주매출 : 250,000 주 (11.11%)",
-   "band_low": 9500,
-   "band_high": 11500,
-   "offer_price": 11500,
-   "offer_amount": 25875000000,
-   "underwriters": [
-    "미래에셋증권 주식회사"
-   ],
-   "bookbuilding_from": "2026-12-03",
-   "bookbuilding_to": "2026-12-09",
-   "subscription_from": "2026-12-14",
-   "subscription_to": "2026-12-15",
-   "payment_date": "2026-12-17",
-   "refund_date": "2026-12-17",
-   "listing_date": "2026-12-23",
-   "subscription_competition": 1795.57,
-   "proportional_competition": 3591.0,
-   "institutional_competition": 879.92,
-   "lockup_ratio": 1.07,
-   "lockup_breakdown": {
-    "m6": 10814000,
-    "m3": 2000,
-    "d15": 5082100,
-    "total": 15898100
-   },
-   "allocation": {
-    "institutional": {
-     "shares": 1687500,
-     "pct": 75.0
-    },
-    "retail": {
-     "shares": 562500,
-     "pct": 25.0
-    }
-   },
-   "filed_date": "2026-11-17",
-   "key": "엠디에스코리아",
-   "sources": {
-    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2362",
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "dday": 2,
-   "band_position": {
-    "label": "상단 확정",
-    "pct": 0.0
-   },
+   "dday": 4,
    "has_official": true
   },
   {
    "name": "제논",
    "code": "0158J0",
    "market": "코스닥",
-   "status": "상장대기",
    "industry": "컴퓨터시스템 통합 자문, 구축 및 관리업",
    "ceo": "고석태",
    "company_class": "중소일반",
@@ -416,7 +442,7 @@
    "homepage": "genon.ai/",
    "revenue": 11744000000,
    "net_income": 1139000000,
-   "capital": 6033000000,
+   "capital": 6948000000,
    "par_value": 500,
    "shares_offered": 1760000,
    "offer_structure": "신주모집 : 1,760,000 주 (100%)",
@@ -503,7 +529,7 @@
     "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2341",
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
-   "dday": 3,
+   "status": "상장완료",
    "band_position": {
     "label": "하단 미달",
     "pct": -17.5
@@ -511,10 +537,71 @@
    "has_official": true
   },
   {
+   "name": "엠디에스코리아",
+   "code": "0159M0",
+   "market": "코스닥",
+   "industry": "기타 식료품 제조업",
+   "ceo": "문동준",
+   "company_class": "중소일반",
+   "address": "경기 파주시 파주읍 파주읍 가마울길 212-17",
+   "homepage": "mdskorea.co.kr",
+   "revenue": 97972000000,
+   "net_income": 6512000000,
+   "capital": 3545000000,
+   "par_value": 500,
+   "shares_offered": 2250000,
+   "offer_structure": "신주모집 : 2,000,000 주 (88.89%) \n\t/   구주매출 : 250,000 주 (11.11%)",
+   "band_low": 9500,
+   "band_high": 11500,
+   "offer_price": 11500,
+   "offer_amount": 25875000000,
+   "underwriters": [
+    "미래에셋증권 주식회사"
+   ],
+   "bookbuilding_from": "2026-12-03",
+   "bookbuilding_to": "2026-12-09",
+   "subscription_from": "2026-12-14",
+   "subscription_to": "2026-12-15",
+   "payment_date": "2026-12-17",
+   "refund_date": "2026-12-17",
+   "listing_date": "2026-12-23",
+   "subscription_competition": 1795.57,
+   "proportional_competition": 3591.0,
+   "institutional_competition": 879.92,
+   "lockup_ratio": 1.07,
+   "lockup_breakdown": {
+    "m6": 10814000,
+    "m3": 2000,
+    "d15": 5082100,
+    "total": 15898100
+   },
+   "allocation": {
+    "institutional": {
+     "shares": 1687500,
+     "pct": 75.0
+    },
+    "retail": {
+     "shares": 562500,
+     "pct": 25.0
+    }
+   },
+   "filed_date": "2026-11-17",
+   "key": "엠디에스코리아",
+   "sources": {
+    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2362",
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "band_position": {
+    "label": "상단 확정",
+    "pct": 0.0
+   },
+   "has_official": true
+  },
+  {
    "name": "데스틴파워",
    "code": "273940",
    "market": "코스닥",
-   "status": "상장대기",
    "industry": "전동기, 발전기 및 전기 변환장치 제조업",
    "ceo": "오성진",
    "company_class": "중소일반",
@@ -522,7 +609,7 @@
    "homepage": "www.destinpower.com",
    "revenue": 29851000000,
    "net_income": 5852000000,
-   "capital": 6146000000,
+   "capital": 7186000000,
    "par_value": 500,
    "shares_offered": 2000000,
    "offer_structure": "신주모집 : 2,000,000 주 (100%)",
@@ -605,10 +692,110 @@
     "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2356",
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
-   "dday": 1,
+   "status": "상장완료",
    "band_position": {
     "label": "하단 미달",
     "pct": -25.0
+   },
+   "has_official": true
+  },
+  {
+   "name": "인터엑스",
+   "code": "480200",
+   "market": "코스닥",
+   "industry": "응용 소프트웨어 개발 및 공급업",
+   "ceo": "박정윤",
+   "company_class": "중소일반",
+   "address": "울산광역시 중구 종가6길 7 10층(우정동, 혁신더테라스)",
+   "revenue": 8645000000,
+   "net_income": -20272000000,
+   "capital": 6979000000,
+   "par_value": 500,
+   "shares_offered": 2400000,
+   "offer_structure": "신주모집 : 2,400,000 주 (100%)",
+   "band_low": 10000,
+   "band_high": 13000,
+   "offer_price": 8000,
+   "offer_amount": 19200000000,
+   "underwriters": [
+    "한국투자증권(주)"
+   ],
+   "bookbuilding_from": "2026-11-30",
+   "bookbuilding_to": "2026-12-04",
+   "subscription_from": "2026-12-09",
+   "subscription_to": "2026-12-10",
+   "payment_date": "2026-12-14",
+   "refund_date": "2026-12-14",
+   "listing_date": "2026-12-21",
+   "subscription_competition": 1.6,
+   "proportional_competition": 3.0,
+   "institutional_competition": 83.81,
+   "lockup_ratio": 0.08,
+   "lockup_breakdown": {
+    "m6": 122000,
+    "m3": 1000,
+    "m1": 0,
+    "d15": 0,
+    "total": 123000
+   },
+   "price_distribution": [
+    {
+     "band": "가격 미제시",
+     "orders": null,
+     "shares": null,
+     "pct": null
+    },
+    {
+     "band": "13,000원(상단) 초과",
+     "orders": 4,
+     "shares": 30000,
+     "pct": 0.02
+    },
+    {
+     "band": "13,000원(상단)",
+     "orders": 52,
+     "shares": 39792500,
+     "pct": 26.38
+    },
+    {
+     "band": "10,000원 초과 ~ 13,000원 미만",
+     "orders": null,
+     "shares": null,
+     "pct": null
+    },
+    {
+     "band": "10,000원(하단)",
+     "orders": 72,
+     "shares": 24792000,
+     "pct": 16.43
+    },
+    {
+     "band": "10,000원(하단) 미만",
+     "orders": 258,
+     "shares": 86238000,
+     "pct": 57.17
+    }
+   ],
+   "allocation": {
+    "institutional": {
+     "shares": 1800000,
+     "pct": 75.0
+    },
+    "retail": {
+     "shares": 600000,
+     "pct": 25.0
+    }
+   },
+   "filed_date": "2026-10-22",
+   "key": "인터엑스",
+   "sources": {
+    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2353",
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "band_position": {
+    "label": "하단 미달",
+    "pct": -20.0
    },
    "has_official": true
   },
@@ -710,107 +897,6 @@
    "band_position": {
     "label": "하단 미달",
     "pct": -18.7
-   },
-   "has_official": true
-  },
-  {
-   "name": "인터엑스",
-   "code": "480200",
-   "market": "코스닥",
-   "industry": "응용 소프트웨어 개발 및 공급업",
-   "ceo": "박정윤",
-   "company_class": "중소일반",
-   "address": "울산광역시 중구 종가6길 7 10층(우정동, 혁신더테라스)",
-   "revenue": 8645000000,
-   "net_income": -20272000000,
-   "capital": 6979000000,
-   "par_value": 500,
-   "shares_offered": 2400000,
-   "offer_structure": "신주모집 : 2,400,000 주 (100%)",
-   "band_low": 10000,
-   "band_high": 13000,
-   "offer_price": 8000,
-   "offer_amount": 19200000000,
-   "underwriters": [
-    "한국투자증권(주)"
-   ],
-   "bookbuilding_from": "2026-11-30",
-   "bookbuilding_to": "2026-12-04",
-   "subscription_from": "2026-12-09",
-   "subscription_to": "2026-12-10",
-   "payment_date": "2026-12-14",
-   "refund_date": "2026-12-14",
-   "listing_date": "2026-12-21",
-   "subscription_competition": 1.6,
-   "proportional_competition": 3.0,
-   "institutional_competition": 83.81,
-   "lockup_ratio": 0.08,
-   "lockup_breakdown": {
-    "m6": 122000,
-    "m3": 1000,
-    "m1": 0,
-    "d15": 0,
-    "total": 123000
-   },
-   "price_distribution": [
-    {
-     "band": "가격 미제시",
-     "orders": null,
-     "shares": null,
-     "pct": null
-    },
-    {
-     "band": "13,000원(상단) 초과",
-     "orders": 4,
-     "shares": 30000,
-     "pct": 0.02
-    },
-    {
-     "band": "13,000원(상단)",
-     "orders": 52,
-     "shares": 39792500,
-     "pct": 26.38
-    },
-    {
-     "band": "10,000원 초과 ~ 13,000원 미만",
-     "orders": null,
-     "shares": null,
-     "pct": null
-    },
-    {
-     "band": "10,000원(하단)",
-     "orders": 72,
-     "shares": 24792000,
-     "pct": 16.43
-    },
-    {
-     "band": "10,000원(하단) 미만",
-     "orders": 258,
-     "shares": 86238000,
-     "pct": 57.17
-    }
-   ],
-   "allocation": {
-    "institutional": {
-     "shares": 1800000,
-     "pct": 75.0
-    },
-    "retail": {
-     "shares": 600000,
-     "pct": 25.0
-    }
-   },
-   "filed_date": "2026-10-22",
-   "key": "인터엑스",
-   "sources": {
-    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2353",
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "dday": 0,
-   "band_position": {
-    "label": "하단 미달",
-    "pct": -20.0
    },
    "has_official": true
   },
@@ -1177,6 +1263,28 @@
    "has_official": true
   },
   {
+   "market": "코스닥",
+   "filed_date": "2026-09-21",
+   "bookbuilding_from": "2026-11-02",
+   "bookbuilding_to": "2026-11-06",
+   "subscription_from": "2026-11-10",
+   "subscription_to": "2026-11-11",
+   "payment_date": "2026-11-13",
+   "listing_date": "2026-11-20",
+   "offer_price": 5700,
+   "offer_amount": 25080000000,
+   "underwriters": [
+    "IBK투자증권(주)"
+   ],
+   "name": "하나에어로",
+   "key": "하나에어로",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
    "name": "하나에어로다이내믹스",
    "code": "271160",
    "market": "코스닥",
@@ -1236,28 +1344,6 @@
     "pct": 0.0
    },
    "has_official": false
-  },
-  {
-   "market": "코스닥",
-   "filed_date": "2026-09-21",
-   "bookbuilding_from": "2026-11-02",
-   "bookbuilding_to": "2026-11-06",
-   "subscription_from": "2026-11-10",
-   "subscription_to": "2026-11-11",
-   "payment_date": "2026-11-13",
-   "listing_date": "2026-11-20",
-   "offer_price": 5700,
-   "offer_amount": 25080000000,
-   "underwriters": [
-    "IBK투자증권(주)"
-   ],
-   "name": "하나에어로",
-   "key": "하나에어로",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
   },
   {
    "name": "에이엘로봇",
@@ -1626,66 +1712,6 @@
    "has_official": true
   },
   {
-   "name": "바로팜",
-   "code": "952366",
-   "market": "코스닥",
-   "industry": "전자상거래 소매 중개업",
-   "ceo": "김슬기",
-   "company_class": "중소일반",
-   "address": "서울특별시 강남구 역삼로 169 3층(역삼동, 명우빌딩)",
-   "homepage": "baropharm.com",
-   "revenue": 96724000000,
-   "net_income": -9679000000,
-   "capital": 5982000000,
-   "par_value": 500,
-   "shares_offered": 1780000,
-   "offer_structure": "신주모집 : 1,780,000 주 (100%)",
-   "band_low": 16400,
-   "band_high": 20200,
-   "offer_price": 16400,
-   "offer_amount": 29192000000,
-   "underwriters": [
-    "미래에셋증권 주식회사"
-   ],
-   "bookbuilding_from": "2026-10-22",
-   "bookbuilding_to": "2026-10-28",
-   "subscription_from": "2026-11-02",
-   "subscription_to": "2026-11-03",
-   "payment_date": "2026-11-05",
-   "refund_date": "2026-11-05",
-   "listing_date": "2026-11-11",
-   "subscription_competition": 19.27,
-   "proportional_competition": 39.0,
-   "institutional_competition": 152.36,
-   "lockup_ratio": 0.03,
-   "lockup_breakdown": {
-    "d15": 71000,
-    "total": 71000
-   },
-   "allocation": {
-    "institutional": {
-     "shares": 1335000,
-     "pct": 75.0
-    },
-    "retail": {
-     "shares": 445000,
-     "pct": 25.0
-    }
-   },
-   "filed_date": "2026-09-08",
-   "key": "바로팜",
-   "sources": {
-    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2325",
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "band_position": {
-    "label": "하단 확정",
-    "pct": 0.0
-   },
-   "has_official": true
-  },
-  {
    "name": "동원파츠",
    "code": "0162D0",
    "market": "코스닥",
@@ -1782,6 +1808,66 @@
    "status": "상장완료",
    "band_position": {
     "label": "상단 확정",
+    "pct": 0.0
+   },
+   "has_official": true
+  },
+  {
+   "name": "바로팜",
+   "code": "952366",
+   "market": "코스닥",
+   "industry": "전자상거래 소매 중개업",
+   "ceo": "김슬기",
+   "company_class": "중소일반",
+   "address": "서울특별시 강남구 역삼로 169 3층(역삼동, 명우빌딩)",
+   "homepage": "baropharm.com",
+   "revenue": 96724000000,
+   "net_income": -9679000000,
+   "capital": 5982000000,
+   "par_value": 500,
+   "shares_offered": 1780000,
+   "offer_structure": "신주모집 : 1,780,000 주 (100%)",
+   "band_low": 16400,
+   "band_high": 20200,
+   "offer_price": 16400,
+   "offer_amount": 29192000000,
+   "underwriters": [
+    "미래에셋증권 주식회사"
+   ],
+   "bookbuilding_from": "2026-10-22",
+   "bookbuilding_to": "2026-10-28",
+   "subscription_from": "2026-11-02",
+   "subscription_to": "2026-11-03",
+   "payment_date": "2026-11-05",
+   "refund_date": "2026-11-05",
+   "listing_date": "2026-11-11",
+   "subscription_competition": 19.27,
+   "proportional_competition": 39.0,
+   "institutional_competition": 152.36,
+   "lockup_ratio": 0.03,
+   "lockup_breakdown": {
+    "d15": 71000,
+    "total": 71000
+   },
+   "allocation": {
+    "institutional": {
+     "shares": 1335000,
+     "pct": 75.0
+    },
+    "retail": {
+     "shares": 445000,
+     "pct": 25.0
+    }
+   },
+   "filed_date": "2026-09-08",
+   "key": "바로팜",
+   "sources": {
+    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2325",
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "band_position": {
+    "label": "하단 확정",
     "pct": 0.0
    },
    "has_official": true
@@ -2166,107 +2252,6 @@
    "has_official": true
   },
   {
-   "name": "크리에이츠",
-   "code": "439270",
-   "market": "코스닥",
-   "industry": "그 외 기타 달리 분류되지 않은 제품 제조업",
-   "ceo": "석재호",
-   "company_class": "중소일반",
-   "address": "경기도 수원시 영통구 덕영대로1556번길 16 (영통동, 디지털엠파이어빌딩) 제A동 407호",
-   "homepage": "www.mycreatz.com",
-   "revenue": 104182000000,
-   "net_income": 21632000000,
-   "capital": 2626000000,
-   "par_value": 200,
-   "shares_offered": 1400000,
-   "offer_structure": "신주모집 : 1,400,000 주 (100%)",
-   "band_low": 15000,
-   "band_high": 18000,
-   "offer_price": 15000,
-   "offer_amount": 21000000000,
-   "underwriters": [
-    "삼성증권(주)"
-   ],
-   "bookbuilding_from": "2026-10-12",
-   "bookbuilding_to": "2026-10-16",
-   "subscription_from": "2026-10-20",
-   "subscription_to": "2026-10-21",
-   "payment_date": "2026-10-23",
-   "refund_date": "2026-10-23",
-   "listing_date": "2026-10-29",
-   "subscription_competition": 6.92,
-   "proportional_competition": 14.0,
-   "institutional_competition": 240.46,
-   "lockup_ratio": 0.0,
-   "lockup_breakdown": {
-    "m6": 0,
-    "m3": 0,
-    "m1": 0,
-    "d15": 5000,
-    "total": 5000
-   },
-   "price_distribution": [
-    {
-     "band": "가격 미제시",
-     "orders": 5,
-     "shares": 2098000,
-     "pct": 0.8
-    },
-    {
-     "band": "18,000원 초과",
-     "orders": 2,
-     "shares": 15000,
-     "pct": null
-    },
-    {
-     "band": "18,000원",
-     "orders": 183,
-     "shares": 80088953,
-     "pct": 31.7
-    },
-    {
-     "band": "15,000원 초과 18,000원 미만",
-     "orders": null,
-     "shares": null,
-     "pct": null
-    },
-    {
-     "band": "15,000원",
-     "orders": 207,
-     "shares": 38828700,
-     "pct": 15.4
-    },
-    {
-     "band": "15,000원 미만",
-     "orders": 434,
-     "shares": 131455200,
-     "pct": 52.1
-    }
-   ],
-   "allocation": {
-    "institutional": {
-     "shares": 1050000,
-     "pct": 75.0
-    },
-    "retail": {
-     "shares": 350000,
-     "pct": 25.0
-    }
-   },
-   "filed_date": "2026-09-04",
-   "key": "크리에이츠",
-   "sources": {
-    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2323",
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "band_position": {
-    "label": "하단 확정",
-    "pct": 0.0
-   },
-   "has_official": true
-  },
-  {
    "name": "한화플러스스팩6호",
    "code": "0127E0",
    "market": "코스닥",
@@ -2429,25 +2414,104 @@
    "has_official": true
   },
   {
+   "name": "크리에이츠",
+   "code": "439270",
    "market": "코스닥",
-   "filed_date": "2026-08-26",
-   "bookbuilding_from": "2026-10-12",
-   "bookbuilding_to": "2026-10-13",
-   "subscription_from": "2026-10-15",
-   "subscription_to": "2026-10-16",
-   "payment_date": "2026-10-20",
-   "listing_date": "2026-10-27",
-   "offer_price": 2000,
-   "offer_amount": 13000000000,
+   "industry": "그 외 기타 달리 분류되지 않은 제품 제조업",
+   "ceo": "석재호",
+   "company_class": "중소일반",
+   "address": "경기도 수원시 영통구 덕영대로1556번길 16 (영통동, 디지털엠파이어빌딩) 제A동 407호",
+   "homepage": "www.mycreatz.com",
+   "revenue": 104182000000,
+   "net_income": 21632000000,
+   "capital": 2626000000,
+   "par_value": 200,
+   "shares_offered": 1400000,
+   "offer_structure": "신주모집 : 1,400,000 주 (100%)",
+   "band_low": 15000,
+   "band_high": 18000,
+   "offer_price": 15000,
+   "offer_amount": 21000000000,
    "underwriters": [
-    "SK증권(주)"
+    "삼성증권(주)"
    ],
-   "name": "에스케이증권제14호기업인수목적",
-   "key": "에스케이증권제14호기업인수목적",
+   "bookbuilding_from": "2026-10-12",
+   "bookbuilding_to": "2026-10-16",
+   "subscription_from": "2026-10-20",
+   "subscription_to": "2026-10-21",
+   "payment_date": "2026-10-23",
+   "refund_date": "2026-10-23",
+   "listing_date": "2026-10-29",
+   "subscription_competition": 6.92,
+   "proportional_competition": 14.0,
+   "institutional_competition": 240.46,
+   "lockup_ratio": 0.0,
+   "lockup_breakdown": {
+    "m6": 0,
+    "m3": 0,
+    "m1": 0,
+    "d15": 5000,
+    "total": 5000
+   },
+   "price_distribution": [
+    {
+     "band": "가격 미제시",
+     "orders": 5,
+     "shares": 2098000,
+     "pct": 0.8
+    },
+    {
+     "band": "18,000원 초과",
+     "orders": 2,
+     "shares": 15000,
+     "pct": null
+    },
+    {
+     "band": "18,000원",
+     "orders": 183,
+     "shares": 80088953,
+     "pct": 31.7
+    },
+    {
+     "band": "15,000원 초과 18,000원 미만",
+     "orders": null,
+     "shares": null,
+     "pct": null
+    },
+    {
+     "band": "15,000원",
+     "orders": 207,
+     "shares": 38828700,
+     "pct": 15.4
+    },
+    {
+     "band": "15,000원 미만",
+     "orders": 434,
+     "shares": 131455200,
+     "pct": 52.1
+    }
+   ],
+   "allocation": {
+    "institutional": {
+     "shares": 1050000,
+     "pct": 75.0
+    },
+    "retail": {
+     "shares": 350000,
+     "pct": 25.0
+    }
+   },
+   "filed_date": "2026-09-04",
+   "key": "크리에이츠",
    "sources": {
+    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2323",
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
    "status": "상장완료",
+   "band_position": {
+    "label": "하단 확정",
+    "pct": 0.0
+   },
    "has_official": true
   },
   {
@@ -2500,6 +2564,28 @@
     "pct": 0.0
    },
    "has_official": false
+  },
+  {
+   "market": "코스닥",
+   "filed_date": "2026-08-26",
+   "bookbuilding_from": "2026-10-12",
+   "bookbuilding_to": "2026-10-13",
+   "subscription_from": "2026-10-15",
+   "subscription_to": "2026-10-16",
+   "payment_date": "2026-10-20",
+   "listing_date": "2026-10-27",
+   "offer_price": 2000,
+   "offer_amount": 13000000000,
+   "underwriters": [
+    "SK증권(주)"
+   ],
+   "name": "에스케이증권제14호기업인수목적",
+   "key": "에스케이증권제14호기업인수목적",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
   },
   {
    "name": "디티에스",
@@ -2658,6 +2744,29 @@
    "has_official": true
   },
   {
+   "market": "코스닥",
+   "filed_date": "2026-08-21",
+   "bookbuilding_from": "2026-09-23",
+   "bookbuilding_to": "2026-10-01",
+   "subscription_from": "2026-10-07",
+   "subscription_to": "2026-10-08",
+   "payment_date": "2026-10-13",
+   "listing_date": "2026-10-20",
+   "offer_price": 90500,
+   "offer_amount": 201091000000,
+   "underwriters": [
+    "미래에셋증권 주식회사",
+    "삼성증권(주)"
+   ],
+   "name": "엘리스",
+   "key": "엘리스",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
    "name": "엘리스그룹",
    "code": "0158S0",
    "market": "코스닥",
@@ -2717,29 +2826,6 @@
     "pct": 0.0
    },
    "has_official": false
-  },
-  {
-   "market": "코스닥",
-   "filed_date": "2026-08-21",
-   "bookbuilding_from": "2026-09-23",
-   "bookbuilding_to": "2026-10-01",
-   "subscription_from": "2026-10-07",
-   "subscription_to": "2026-10-08",
-   "payment_date": "2026-10-13",
-   "listing_date": "2026-10-20",
-   "offer_price": 90500,
-   "offer_amount": 201091000000,
-   "underwriters": [
-    "미래에셋증권 주식회사",
-    "삼성증권(주)"
-   ],
-   "name": "엘리스",
-   "key": "엘리스",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
   },
   {
    "name": "진코스텍",
@@ -3009,105 +3095,6 @@
    "has_official": true
   },
   {
-   "name": "글로벌테크놀로지",
-   "code": "486510",
-   "market": "코스닥",
-   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
-   "ceo": "김민선",
-   "company_class": "중소일반",
-   "address": "경기도 화성시 동탄대로21길 10 303-1호(영천동 더퍼스트타워)",
-   "homepage": "www.glbltech.com",
-   "revenue": 29689000000,
-   "net_income": -25889000000,
-   "capital": 9823000000,
-   "par_value": 500,
-   "shares_offered": 4000000,
-   "offer_structure": "신주모집 : 4,000,000 주 (100%)",
-   "band_low": 13000,
-   "band_high": 15000,
-   "offer_price": 10000,
-   "offer_amount": 40000000000,
-   "underwriters": [
-    "한국투자증권(주)"
-   ],
-   "bookbuilding_from": "2026-09-07",
-   "bookbuilding_to": "2026-09-11",
-   "subscription_from": "2026-09-16",
-   "subscription_to": "2026-09-17",
-   "payment_date": "2026-09-21",
-   "refund_date": "2026-09-21",
-   "listing_date": "2026-09-29",
-   "subscription_competition": 57.15,
-   "proportional_competition": 114.0,
-   "institutional_competition": 123.19,
-   "lockup_ratio": 0.27,
-   "lockup_breakdown": {
-    "m1": 0,
-    "d15": 990000,
-    "total": 990000
-   },
-   "price_distribution": [
-    {
-     "band": "가격 미제시",
-     "orders": 5,
-     "shares": 431000,
-     "pct": 0.12
-    },
-    {
-     "band": "15,000원(상단) 초과",
-     "orders": 3,
-     "shares": 14000,
-     "pct": null
-    },
-    {
-     "band": "15,000원(상단)",
-     "orders": 65,
-     "shares": 59159000,
-     "pct": 16.01
-    },
-    {
-     "band": "13,000원(하단) 초과 ~ 15,000원(상단) 미만",
-     "orders": 4,
-     "shares": 67000,
-     "pct": 0.02
-    },
-    {
-     "band": "13,000원(하단)",
-     "orders": 55,
-     "shares": 12585000,
-     "pct": 3.41
-    },
-    {
-     "band": "13,000원(하단) 미만",
-     "orders": 829,
-     "shares": 297302000,
-     "pct": 80.45
-    }
-   ],
-   "allocation": {
-    "institutional": {
-     "shares": 3000000,
-     "pct": 75.0
-    },
-    "retail": {
-     "shares": 1000000,
-     "pct": 25.0
-    }
-   },
-   "filed_date": "2026-07-28",
-   "key": "글로벌테크놀로지",
-   "sources": {
-    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2310",
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "band_position": {
-    "label": "하단 미달",
-    "pct": -23.1
-   },
-   "has_official": true
-  },
-  {
    "name": "덕산넵코어스",
    "code": "266690",
    "market": "코스닥",
@@ -3205,6 +3192,105 @@
    "band_position": {
     "label": "상단 확정",
     "pct": 0.0
+   },
+   "has_official": true
+  },
+  {
+   "name": "글로벌테크놀로지",
+   "code": "486510",
+   "market": "코스닥",
+   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+   "ceo": "김민선",
+   "company_class": "중소일반",
+   "address": "경기도 화성시 동탄대로21길 10 303-1호(영천동 더퍼스트타워)",
+   "homepage": "www.glbltech.com",
+   "revenue": 29689000000,
+   "net_income": -25889000000,
+   "capital": 9823000000,
+   "par_value": 500,
+   "shares_offered": 4000000,
+   "offer_structure": "신주모집 : 4,000,000 주 (100%)",
+   "band_low": 13000,
+   "band_high": 15000,
+   "offer_price": 10000,
+   "offer_amount": 40000000000,
+   "underwriters": [
+    "한국투자증권(주)"
+   ],
+   "bookbuilding_from": "2026-09-07",
+   "bookbuilding_to": "2026-09-11",
+   "subscription_from": "2026-09-16",
+   "subscription_to": "2026-09-17",
+   "payment_date": "2026-09-21",
+   "refund_date": "2026-09-21",
+   "listing_date": "2026-09-29",
+   "subscription_competition": 57.15,
+   "proportional_competition": 114.0,
+   "institutional_competition": 123.19,
+   "lockup_ratio": 0.27,
+   "lockup_breakdown": {
+    "m1": 0,
+    "d15": 990000,
+    "total": 990000
+   },
+   "price_distribution": [
+    {
+     "band": "가격 미제시",
+     "orders": 5,
+     "shares": 431000,
+     "pct": 0.12
+    },
+    {
+     "band": "15,000원(상단) 초과",
+     "orders": 3,
+     "shares": 14000,
+     "pct": null
+    },
+    {
+     "band": "15,000원(상단)",
+     "orders": 65,
+     "shares": 59159000,
+     "pct": 16.01
+    },
+    {
+     "band": "13,000원(하단) 초과 ~ 15,000원(상단) 미만",
+     "orders": 4,
+     "shares": 67000,
+     "pct": 0.02
+    },
+    {
+     "band": "13,000원(하단)",
+     "orders": 55,
+     "shares": 12585000,
+     "pct": 3.41
+    },
+    {
+     "band": "13,000원(하단) 미만",
+     "orders": 829,
+     "shares": 297302000,
+     "pct": 80.45
+    }
+   ],
+   "allocation": {
+    "institutional": {
+     "shares": 3000000,
+     "pct": 75.0
+    },
+    "retail": {
+     "shares": 1000000,
+     "pct": 25.0
+    }
+   },
+   "filed_date": "2026-07-28",
+   "key": "글로벌테크놀로지",
+   "sources": {
+    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2310",
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "band_position": {
+    "label": "하단 미달",
+    "pct": -23.1
    },
    "has_official": true
   },
@@ -3378,57 +3464,6 @@
    "has_official": true
   },
   {
-   "name": "KB스팩34호",
-   "code": "0209J0",
-   "market": "코스닥",
-   "industry": "금융 지원 서비스업",
-   "ceo": "전성훈",
-   "company_class": "중소일반",
-   "address": "서울특별시 영등포구 여의나루로 50 (여의도동, 한국교직원공제회관)",
-   "capital": 721000000,
-   "par_value": 100,
-   "shares_offered": 7000000,
-   "offer_structure": "신주모집 : 7,000,000 주 (100%)",
-   "band_low": 2000,
-   "band_high": 2000,
-   "offer_price": 2000,
-   "offer_amount": 14000000000,
-   "underwriters": [
-    "KB증권"
-   ],
-   "bookbuilding_from": "2026-09-04",
-   "bookbuilding_to": "2026-09-07",
-   "subscription_from": "2026-09-10",
-   "subscription_to": "2026-09-11",
-   "payment_date": "2026-09-15",
-   "refund_date": "2026-09-15",
-   "listing_date": "2026-09-22",
-   "subscription_competition": 397.33,
-   "proportional_competition": 795.0,
-   "institutional_competition": 1232.51,
-   "lockup_ratio": 0.0,
-   "allocation": {
-    "institutional": {
-     "shares": 5250000,
-     "pct": 75.0
-    },
-    "retail": {
-     "shares": 1750000,
-     "pct": 25.0
-    }
-   },
-   "key": "kb스팩34호",
-   "sources": {
-    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2313"
-   },
-   "status": "상장완료",
-   "band_position": {
-    "label": "상단 확정",
-    "pct": 0.0
-   },
-   "has_official": false
-  },
-  {
    "name": "한국스팩17호",
    "code": "0200G0",
    "market": "코스닥",
@@ -3471,6 +3506,79 @@
    "key": "한국스팩17호",
    "sources": {
     "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2314"
+   },
+   "status": "상장완료",
+   "band_position": {
+    "label": "상단 확정",
+    "pct": 0.0
+   },
+   "has_official": false
+  },
+  {
+   "market": "코스닥",
+   "filed_date": "2026-08-13",
+   "bookbuilding_from": "2026-09-04",
+   "bookbuilding_to": "2026-09-07",
+   "subscription_from": "2026-09-10",
+   "subscription_to": "2026-09-11",
+   "payment_date": "2026-09-15",
+   "listing_date": "2026-09-22",
+   "offer_price": 2000,
+   "offer_amount": 14000000000,
+   "underwriters": [
+    "KB증권(주)"
+   ],
+   "name": "KB제34호스팩",
+   "key": "kb제34호스팩",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
+   "name": "KB스팩34호",
+   "code": "0209J0",
+   "market": "코스닥",
+   "industry": "금융 지원 서비스업",
+   "ceo": "전성훈",
+   "company_class": "중소일반",
+   "address": "서울특별시 영등포구 여의나루로 50 (여의도동, 한국교직원공제회관)",
+   "capital": 721000000,
+   "par_value": 100,
+   "shares_offered": 7000000,
+   "offer_structure": "신주모집 : 7,000,000 주 (100%)",
+   "band_low": 2000,
+   "band_high": 2000,
+   "offer_price": 2000,
+   "offer_amount": 14000000000,
+   "underwriters": [
+    "KB증권"
+   ],
+   "bookbuilding_from": "2026-09-04",
+   "bookbuilding_to": "2026-09-07",
+   "subscription_from": "2026-09-10",
+   "subscription_to": "2026-09-11",
+   "payment_date": "2026-09-15",
+   "refund_date": "2026-09-15",
+   "listing_date": "2026-09-22",
+   "subscription_competition": 397.33,
+   "proportional_competition": 795.0,
+   "institutional_competition": 1232.51,
+   "lockup_ratio": 0.0,
+   "allocation": {
+    "institutional": {
+     "shares": 5250000,
+     "pct": 75.0
+    },
+    "retail": {
+     "shares": 1750000,
+     "pct": 25.0
+    }
+   },
+   "key": "kb스팩34호",
+   "sources": {
+    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2313"
    },
    "status": "상장완료",
    "band_position": {
@@ -3563,50 +3671,6 @@
    "has_official": true
   },
   {
-   "market": "코스닥",
-   "filed_date": "2026-08-13",
-   "bookbuilding_from": "2026-09-04",
-   "bookbuilding_to": "2026-09-07",
-   "subscription_from": "2026-09-10",
-   "subscription_to": "2026-09-11",
-   "payment_date": "2026-09-15",
-   "listing_date": "2026-09-22",
-   "offer_price": 2000,
-   "offer_amount": 14000000000,
-   "underwriters": [
-    "KB증권(주)"
-   ],
-   "name": "KB제34호스팩",
-   "key": "kb제34호스팩",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
-   "market": "코스닥",
-   "filed_date": "2026-07-29",
-   "bookbuilding_from": "2026-08-24",
-   "bookbuilding_to": "2026-08-25",
-   "subscription_from": "2026-09-01",
-   "subscription_to": "2026-09-02",
-   "payment_date": "2026-09-04",
-   "listing_date": "2026-09-10",
-   "offer_price": 2000,
-   "offer_amount": 17000000000,
-   "underwriters": [
-    "엔에이치투자증권(주)"
-   ],
-   "name": "엔에이치스팩34호",
-   "key": "엔에이치스팩34호",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
    "name": "NH스팩34호",
    "code": "0197V0",
    "market": "코스닥",
@@ -3656,6 +3720,28 @@
     "pct": 0.0
    },
    "has_official": false
+  },
+  {
+   "market": "코스닥",
+   "filed_date": "2026-07-29",
+   "bookbuilding_from": "2026-08-24",
+   "bookbuilding_to": "2026-08-25",
+   "subscription_from": "2026-09-01",
+   "subscription_to": "2026-09-02",
+   "payment_date": "2026-09-04",
+   "listing_date": "2026-09-10",
+   "offer_price": 2000,
+   "offer_amount": 17000000000,
+   "underwriters": [
+    "엔에이치투자증권(주)"
+   ],
+   "name": "엔에이치스팩34호",
+   "key": "엔에이치스팩34호",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
   },
   {
    "name": "스카이랩스",
@@ -3759,106 +3845,6 @@
    "has_official": true
   },
   {
-   "name": "해치텍",
-   "code": "0155E0",
-   "market": "코스닥",
-   "industry": "비메모리용 및 기타 전자집적회로 제조업",
-   "ceo": "최성민",
-   "company_class": "중소일반",
-   "address": "충청북도 청주시 청원구 오창읍 연구단지로 40 (양청리, 충북테크노파크) 비동 307호",
-   "revenue": 14079000000,
-   "net_income": -8030000000,
-   "capital": 2243000000,
-   "par_value": 500,
-   "shares_offered": 1000000,
-   "offer_structure": "신주모집 : 1,000,000 주 (100%)",
-   "band_low": 23000,
-   "band_high": 28000,
-   "offer_price": 23000,
-   "offer_amount": 23000000000,
-   "underwriters": [
-    "DB증권주식회사"
-   ],
-   "bookbuilding_from": "2026-08-03",
-   "bookbuilding_to": "2026-08-07",
-   "subscription_from": "2026-08-12",
-   "subscription_to": "2026-08-13",
-   "payment_date": "2026-08-18",
-   "refund_date": "2026-08-18",
-   "listing_date": "2026-08-25",
-   "subscription_competition": 25.73,
-   "proportional_competition": 51.0,
-   "institutional_competition": 101.91,
-   "lockup_ratio": 15.08,
-   "lockup_breakdown": {
-    "m6": 0,
-    "m3": 8000,
-    "m1": 0,
-    "d15": 11519000,
-    "total": 11527000
-   },
-   "price_distribution": [
-    {
-     "band": "가격 미제시",
-     "orders": 11,
-     "shares": 5257000,
-     "pct": 6.9
-    },
-    {
-     "band": "28,000원(상단) 초과",
-     "orders": 10,
-     "shares": 2081000,
-     "pct": 2.7
-    },
-    {
-     "band": "28,000원(상단)",
-     "orders": 137,
-     "shares": 36909071,
-     "pct": 48.3
-    },
-    {
-     "band": "23,000원(하단) 초과 ~ 28,000원(상단) 미만",
-     "orders": 1,
-     "shares": 1588,
-     "pct": null
-    },
-    {
-     "band": "23,000(하단)",
-     "orders": 93,
-     "shares": 11184900,
-     "pct": 14.6
-    },
-    {
-     "band": "23,000원(하단) 미만",
-     "orders": 69,
-     "shares": 21002000,
-     "pct": 27.5
-    }
-   ],
-   "allocation": {
-    "institutional": {
-     "shares": 750000,
-     "pct": 75.0
-    },
-    "retail": {
-     "shares": 250000,
-     "pct": 25.0
-    }
-   },
-   "filed_date": "2026-06-26",
-   "key": "해치텍",
-   "sources": {
-    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2304",
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "band_position": {
-    "label": "하단 확정",
-    "pct": 0.0
-   },
-   "has_official": true
-  },
-  {
    "name": "니어스랩",
    "code": "417030",
    "market": "코스닥",
@@ -3955,6 +3941,106 @@
    "status": "상장완료",
    "band_position": {
     "label": "상단 확정",
+    "pct": 0.0
+   },
+   "has_official": true
+  },
+  {
+   "name": "해치텍",
+   "code": "0155E0",
+   "market": "코스닥",
+   "industry": "비메모리용 및 기타 전자집적회로 제조업",
+   "ceo": "최성민",
+   "company_class": "중소일반",
+   "address": "충청북도 청주시 청원구 오창읍 연구단지로 40 (양청리, 충북테크노파크) 비동 307호",
+   "revenue": 14079000000,
+   "net_income": -8030000000,
+   "capital": 2243000000,
+   "par_value": 500,
+   "shares_offered": 1000000,
+   "offer_structure": "신주모집 : 1,000,000 주 (100%)",
+   "band_low": 23000,
+   "band_high": 28000,
+   "offer_price": 23000,
+   "offer_amount": 23000000000,
+   "underwriters": [
+    "DB증권주식회사"
+   ],
+   "bookbuilding_from": "2026-08-03",
+   "bookbuilding_to": "2026-08-07",
+   "subscription_from": "2026-08-12",
+   "subscription_to": "2026-08-13",
+   "payment_date": "2026-08-18",
+   "refund_date": "2026-08-18",
+   "listing_date": "2026-08-25",
+   "subscription_competition": 25.73,
+   "proportional_competition": 51.0,
+   "institutional_competition": 101.91,
+   "lockup_ratio": 15.08,
+   "lockup_breakdown": {
+    "m6": 0,
+    "m3": 8000,
+    "m1": 0,
+    "d15": 11519000,
+    "total": 11527000
+   },
+   "price_distribution": [
+    {
+     "band": "가격 미제시",
+     "orders": 11,
+     "shares": 5257000,
+     "pct": 6.9
+    },
+    {
+     "band": "28,000원(상단) 초과",
+     "orders": 10,
+     "shares": 2081000,
+     "pct": 2.7
+    },
+    {
+     "band": "28,000원(상단)",
+     "orders": 137,
+     "shares": 36909071,
+     "pct": 48.3
+    },
+    {
+     "band": "23,000원(하단) 초과 ~ 28,000원(상단) 미만",
+     "orders": 1,
+     "shares": 1588,
+     "pct": null
+    },
+    {
+     "band": "23,000(하단)",
+     "orders": 93,
+     "shares": 11184900,
+     "pct": 14.6
+    },
+    {
+     "band": "23,000원(하단) 미만",
+     "orders": 69,
+     "shares": 21002000,
+     "pct": 27.5
+    }
+   ],
+   "allocation": {
+    "institutional": {
+     "shares": 750000,
+     "pct": 75.0
+    },
+    "retail": {
+     "shares": 250000,
+     "pct": 25.0
+    }
+   },
+   "filed_date": "2026-06-26",
+   "key": "해치텍",
+   "sources": {
+    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2304",
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "band_position": {
+    "label": "하단 확정",
     "pct": 0.0
    },
    "has_official": true
@@ -4574,6 +4660,28 @@
    "has_official": true
   },
   {
+   "market": "코스닥",
+   "filed_date": "2026-05-26",
+   "bookbuilding_from": "2026-06-17",
+   "bookbuilding_to": "2026-06-18",
+   "subscription_from": "2026-06-22",
+   "subscription_to": "2026-06-23",
+   "payment_date": "2026-06-25",
+   "listing_date": "2026-06-30",
+   "offer_price": 2000,
+   "offer_amount": 11000000000,
+   "underwriters": [
+    "한국투자증권(주)"
+   ],
+   "name": "한국제16호스팩",
+   "key": "한국제16호스팩",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
    "name": "한국스팩16호",
    "code": "0164H0",
    "market": "코스닥",
@@ -4623,28 +4731,6 @@
     "pct": 0.0
    },
    "has_official": false
-  },
-  {
-   "market": "코스닥",
-   "filed_date": "2026-05-26",
-   "bookbuilding_from": "2026-06-17",
-   "bookbuilding_to": "2026-06-18",
-   "subscription_from": "2026-06-22",
-   "subscription_to": "2026-06-23",
-   "payment_date": "2026-06-25",
-   "listing_date": "2026-06-30",
-   "offer_price": 2000,
-   "offer_amount": 11000000000,
-   "underwriters": [
-    "한국투자증권(주)"
-   ],
-   "name": "한국제16호스팩",
-   "key": "한국제16호스팩",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
   },
   {
    "name": "져스텍",
@@ -4952,6 +5038,28 @@
    "has_official": true
   },
   {
+   "market": "코스닥",
+   "filed_date": "2026-04-08",
+   "bookbuilding_from": "2026-05-18",
+   "bookbuilding_to": "2026-05-19",
+   "subscription_from": "2026-05-22",
+   "subscription_to": "2026-05-26",
+   "payment_date": "2026-05-28",
+   "listing_date": "2026-06-05",
+   "offer_price": 2000,
+   "offer_amount": 13000000000,
+   "underwriters": [
+    "대신증권(주)"
+   ],
+   "name": "대신밸런스제20호스팩",
+   "key": "대신밸런스제20호스팩",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
    "name": "대신밸런스스팩20호",
    "code": "0134X0",
    "market": "코스닥",
@@ -5001,28 +5109,6 @@
     "pct": 0.0
    },
    "has_official": false
-  },
-  {
-   "market": "코스닥",
-   "filed_date": "2026-04-08",
-   "bookbuilding_from": "2026-05-18",
-   "bookbuilding_to": "2026-05-19",
-   "subscription_from": "2026-05-22",
-   "subscription_to": "2026-05-26",
-   "payment_date": "2026-05-28",
-   "listing_date": "2026-06-05",
-   "offer_price": 2000,
-   "offer_amount": 13000000000,
-   "underwriters": [
-    "대신증권(주)"
-   ],
-   "name": "대신밸런스제20호스팩",
-   "key": "대신밸런스제20호스팩",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
   },
   {
    "name": "마키나락스",
@@ -5426,6 +5512,28 @@
    "has_official": true
   },
   {
+   "market": "코스닥",
+   "filed_date": "2026-03-10",
+   "bookbuilding_from": "2026-04-09",
+   "bookbuilding_to": "2026-04-10",
+   "subscription_from": "2026-04-14",
+   "subscription_to": "2026-04-15",
+   "payment_date": "2026-04-17",
+   "listing_date": "2026-04-23",
+   "offer_price": 2000,
+   "offer_amount": 12000000000,
+   "underwriters": [
+    "키움증권(주)"
+   ],
+   "name": "키움히어로제2호스팩",
+   "key": "키움히어로제2호스팩",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
    "name": "키움히어로스팩2호",
    "code": "0131D0",
    "market": "코스닥",
@@ -5468,79 +5576,6 @@
    "key": "키움히어로스팩2호",
    "sources": {
     "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2282"
-   },
-   "status": "상장완료",
-   "band_position": {
-    "label": "상단 확정",
-    "pct": 0.0
-   },
-   "has_official": false
-  },
-  {
-   "market": "코스닥",
-   "filed_date": "2026-03-10",
-   "bookbuilding_from": "2026-04-09",
-   "bookbuilding_to": "2026-04-10",
-   "subscription_from": "2026-04-14",
-   "subscription_to": "2026-04-15",
-   "payment_date": "2026-04-17",
-   "listing_date": "2026-04-23",
-   "offer_price": 2000,
-   "offer_amount": 12000000000,
-   "underwriters": [
-    "키움증권(주)"
-   ],
-   "name": "키움히어로제2호스팩",
-   "key": "키움히어로제2호스팩",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
-   "name": "교보스팩20호",
-   "code": "0132G0",
-   "market": "코스닥",
-   "industry": "기타 금융업",
-   "ceo": "김서호",
-   "company_class": "중소일반",
-   "address": "서울특별시 영등포구 의사당대로 97, 17층",
-   "capital": 597000000,
-   "par_value": 100,
-   "shares_offered": 5400000,
-   "offer_structure": "신주모집 : 5,400,000 주 (100%)",
-   "band_low": 2000,
-   "band_high": 2000,
-   "offer_price": 2000,
-   "offer_amount": 10800000000,
-   "underwriters": [
-    "교보증권"
-   ],
-   "bookbuilding_from": "2026-03-16",
-   "bookbuilding_to": "2026-03-17",
-   "subscription_from": "2026-03-23",
-   "subscription_to": "2026-03-24",
-   "payment_date": "2026-03-26",
-   "refund_date": "2026-03-26",
-   "listing_date": "2026-04-02",
-   "subscription_competition": 747.0,
-   "proportional_competition": 1494.0,
-   "institutional_competition": 1196.99,
-   "lockup_ratio": 0.0,
-   "allocation": {
-    "institutional": {
-     "shares": 4050000,
-     "pct": 75.0
-    },
-    "retail": {
-     "shares": 1350000,
-     "pct": 25.0
-    }
-   },
-   "key": "교보스팩20호",
-   "sources": {
-    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2279"
    },
    "status": "상장완료",
    "band_position": {
@@ -5617,6 +5652,57 @@
    "has_official": true
   },
   {
+   "name": "교보스팩20호",
+   "code": "0132G0",
+   "market": "코스닥",
+   "industry": "기타 금융업",
+   "ceo": "김서호",
+   "company_class": "중소일반",
+   "address": "서울특별시 영등포구 의사당대로 97, 17층",
+   "capital": 597000000,
+   "par_value": 100,
+   "shares_offered": 5400000,
+   "offer_structure": "신주모집 : 5,400,000 주 (100%)",
+   "band_low": 2000,
+   "band_high": 2000,
+   "offer_price": 2000,
+   "offer_amount": 10800000000,
+   "underwriters": [
+    "교보증권"
+   ],
+   "bookbuilding_from": "2026-03-16",
+   "bookbuilding_to": "2026-03-17",
+   "subscription_from": "2026-03-23",
+   "subscription_to": "2026-03-24",
+   "payment_date": "2026-03-26",
+   "refund_date": "2026-03-26",
+   "listing_date": "2026-04-02",
+   "subscription_competition": 747.0,
+   "proportional_competition": 1494.0,
+   "institutional_competition": 1196.99,
+   "lockup_ratio": 0.0,
+   "allocation": {
+    "institutional": {
+     "shares": 4050000,
+     "pct": 75.0
+    },
+    "retail": {
+     "shares": 1350000,
+     "pct": 25.0
+    }
+   },
+   "key": "교보스팩20호",
+   "sources": {
+    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2279"
+   },
+   "status": "상장완료",
+   "band_position": {
+    "label": "상단 확정",
+    "pct": 0.0
+   },
+   "has_official": false
+  },
+  {
    "market": "코스닥",
    "filed_date": "2026-02-12",
    "bookbuilding_from": "2026-03-16",
@@ -5637,57 +5723,6 @@
    },
    "status": "상장완료",
    "has_official": true
-  },
-  {
-   "name": "신한스팩17호",
-   "code": "0130D0",
-   "market": "코스닥",
-   "industry": "금융 지원 서비스업",
-   "ceo": "이효상",
-   "company_class": "중소일반",
-   "address": "서울특별시 영등포구 의사당대로 96 (여의도동, TPTower)",
-   "capital": 534000000,
-   "par_value": 100,
-   "shares_offered": 5000000,
-   "offer_structure": "신주모집 : 5,000,000 주 (100%)",
-   "band_low": 2000,
-   "band_high": 2000,
-   "offer_price": 2000,
-   "offer_amount": 10000000000,
-   "underwriters": [
-    "신한투자증권"
-   ],
-   "bookbuilding_from": "2026-03-13",
-   "bookbuilding_to": "2026-03-16",
-   "subscription_from": "2026-03-19",
-   "subscription_to": "2026-03-20",
-   "payment_date": "2026-03-24",
-   "refund_date": "2026-03-24",
-   "listing_date": "2026-04-01",
-   "subscription_competition": 1403.74,
-   "proportional_competition": 2807.0,
-   "institutional_competition": 1343.8,
-   "lockup_ratio": 0.0,
-   "allocation": {
-    "institutional": {
-     "shares": 3750000,
-     "pct": 75.0
-    },
-    "retail": {
-     "shares": 1250000,
-     "pct": 25.0
-    }
-   },
-   "key": "신한스팩17호",
-   "sources": {
-    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2280"
-   },
-   "status": "상장완료",
-   "band_position": {
-    "label": "상단 확정",
-    "pct": 0.0
-   },
-   "has_official": false
   },
   {
    "market": "코스닥",
@@ -5774,6 +5809,57 @@
     "pct": 0.0
    },
    "has_official": true
+  },
+  {
+   "name": "신한스팩17호",
+   "code": "0130D0",
+   "market": "코스닥",
+   "industry": "금융 지원 서비스업",
+   "ceo": "이효상",
+   "company_class": "중소일반",
+   "address": "서울특별시 영등포구 의사당대로 96 (여의도동, TPTower)",
+   "capital": 534000000,
+   "par_value": 100,
+   "shares_offered": 5000000,
+   "offer_structure": "신주모집 : 5,000,000 주 (100%)",
+   "band_low": 2000,
+   "band_high": 2000,
+   "offer_price": 2000,
+   "offer_amount": 10000000000,
+   "underwriters": [
+    "신한투자증권"
+   ],
+   "bookbuilding_from": "2026-03-13",
+   "bookbuilding_to": "2026-03-16",
+   "subscription_from": "2026-03-19",
+   "subscription_to": "2026-03-20",
+   "payment_date": "2026-03-24",
+   "refund_date": "2026-03-24",
+   "listing_date": "2026-04-01",
+   "subscription_competition": 1403.74,
+   "proportional_competition": 2807.0,
+   "institutional_competition": 1343.8,
+   "lockup_ratio": 0.0,
+   "allocation": {
+    "institutional": {
+     "shares": 3750000,
+     "pct": 75.0
+    },
+    "retail": {
+     "shares": 1250000,
+     "pct": 25.0
+    }
+   },
+   "key": "신한스팩17호",
+   "sources": {
+    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2280"
+   },
+   "status": "상장완료",
+   "band_position": {
+    "label": "상단 확정",
+    "pct": 0.0
+   },
+   "has_official": false
   },
   {
    "market": "코스닥",
@@ -6802,91 +6888,6 @@
    "has_official": true
   },
   {
-   "name": "삼진식품",
-   "code": "0013V0",
-   "market": "코스닥",
-   "industry": "수산동물 훈제, 조리 및 유사 조제식품 제조업",
-   "ceo": "박용준",
-   "company_class": "중소일반",
-   "address": "부산광역시 영도구 태종로99번길 36 (봉래동2가)",
-   "homepage": "www.samjinfood.com",
-   "revenue": 96400000000,
-   "net_income": 1019000000,
-   "capital": 4959000000,
-   "par_value": 500,
-   "shares_offered": 2000000,
-   "offer_structure": "신주모집 : 2,000,000 주 (100%)",
-   "band_low": 6700,
-   "band_high": 7600,
-   "offer_price": 7600,
-   "offer_amount": 15200000000,
-   "underwriters": [
-    "대신증권(주)"
-   ],
-   "bookbuilding_from": "2025-12-03",
-   "bookbuilding_to": "2025-12-09",
-   "subscription_from": "2025-12-11",
-   "subscription_to": "2025-12-12",
-   "payment_date": "2025-12-16",
-   "refund_date": "2025-12-16",
-   "listing_date": "2025-12-22",
-   "subscription_competition": 3224.76,
-   "proportional_competition": 6450.0,
-   "institutional_competition": 1303.87,
-   "lockup_ratio": 41.05,
-   "lockup_breakdown": {
-    "m6": 17291000,
-    "m3": 82715000,
-    "m1": 87675000,
-    "d15": 615210000,
-    "total": 802891000
-   },
-   "allocation": {
-    "institutional": {
-     "shares": 1500000,
-     "pct": 75.0
-    },
-    "retail": {
-     "shares": 500000,
-     "pct": 25.0
-    }
-   },
-   "filed_date": "2025-11-03",
-   "key": "삼진식품",
-   "sources": {
-    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2252",
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "band_position": {
-    "label": "상단 확정",
-    "pct": 0.0
-   },
-   "has_official": true
-  },
-  {
-   "market": "코스닥",
-   "filed_date": "2025-11-07",
-   "bookbuilding_from": "2025-12-03",
-   "bookbuilding_to": "2025-12-04",
-   "subscription_from": "2025-12-11",
-   "subscription_to": "2025-12-12",
-   "payment_date": "2025-12-16",
-   "listing_date": "2025-12-22",
-   "offer_price": 2000,
-   "offer_amount": 14000000000,
-   "underwriters": [
-    "하나증권주식회사"
-   ],
-   "name": "하나36호스팩",
-   "key": "하나36호스팩",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
    "name": "하나스팩36호",
    "code": "0101C0",
    "market": "코스닥",
@@ -6938,56 +6939,69 @@
    "has_official": false
   },
   {
-   "name": "미래에셋비전스팩11호",
-   "code": "0099W0",
    "market": "코스닥",
-   "industry": "그 외 기타 금융 지원 서비스업",
-   "ceo": "김양태",
-   "company_class": "중소일반",
-   "address": "서울특별시 중구 을지로5길 26 (수하동, 미래에셋센터원)",
-   "capital": 700000000,
-   "par_value": 100,
-   "shares_offered": 6000000,
-   "offer_structure": "신주모집 : 6,000,000 주 (100%)",
-   "band_low": 2000,
-   "band_high": 2000,
+   "filed_date": "2025-11-07",
+   "bookbuilding_from": "2025-12-03",
+   "bookbuilding_to": "2025-12-04",
+   "subscription_from": "2025-12-11",
+   "subscription_to": "2025-12-12",
+   "payment_date": "2025-12-16",
+   "listing_date": "2025-12-22",
    "offer_price": 2000,
-   "offer_amount": 12000000000,
+   "offer_amount": 14000000000,
    "underwriters": [
-    "미래에셋증권 주식회사"
+    "하나증권주식회사"
    ],
+   "name": "하나36호스팩",
+   "key": "하나36호스팩",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
+   "market": "코스닥",
+   "filed_date": "2025-11-03",
+   "bookbuilding_from": "2025-12-03",
+   "bookbuilding_to": "2025-12-09",
+   "subscription_from": "2025-12-11",
+   "subscription_to": "2025-12-12",
+   "payment_date": "2025-12-16",
+   "listing_date": "2025-12-22",
+   "offer_price": 7600,
+   "offer_amount": 15200000000,
+   "underwriters": [
+    "대신증권(주)"
+   ],
+   "name": "삼진식품",
+   "key": "삼진식품",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
+   "market": "코스닥",
+   "filed_date": "2025-11-11",
    "bookbuilding_from": "2025-12-04",
    "bookbuilding_to": "2025-12-05",
    "subscription_from": "2025-12-10",
    "subscription_to": "2025-12-11",
    "payment_date": "2025-12-15",
-   "refund_date": "2025-12-15",
    "listing_date": "2025-12-22",
-   "subscription_competition": 593.86,
-   "proportional_competition": 1188.0,
-   "institutional_competition": 1144.01,
-   "lockup_ratio": 0.0,
-   "allocation": {
-    "institutional": {
-     "shares": 4500000,
-     "pct": 75.0
-    },
-    "retail": {
-     "shares": 1500000,
-     "pct": 25.0
-    }
-   },
-   "filed_date": "2025-11-11",
+   "offer_price": 2000,
+   "offer_amount": 12000000000,
+   "underwriters": [
+    "미래에셋증권 주식회사"
+   ],
+   "name": "미래에셋비전스팩11호",
    "key": "미래에셋비전스팩11호",
    "sources": {
-    "ipo38": "http://www.38.co.kr/html/fund/?o=v&no=2263",
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
    "status": "상장완료",
-   "band_position": {
-    "label": "상단 확정",
-    "pct": 0.0
-   },
    "has_official": true
   },
   {
@@ -7125,28 +7139,6 @@
   },
   {
    "market": "코스닥",
-   "filed_date": "2025-11-05",
-   "bookbuilding_from": "2025-11-27",
-   "bookbuilding_to": "2025-11-28",
-   "subscription_from": "2025-12-02",
-   "subscription_to": "2025-12-03",
-   "payment_date": "2025-12-05",
-   "listing_date": "2025-12-11",
-   "offer_price": 2000,
-   "offer_amount": 10000000000,
-   "underwriters": [
-    "유진투자증권(주)"
-   ],
-   "name": "유진스팩12호",
-   "key": "유진스팩12호",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
-   "market": "코스닥",
    "filed_date": "2025-10-14",
    "bookbuilding_from": "2025-11-21",
    "bookbuilding_to": "2025-11-27",
@@ -7161,6 +7153,28 @@
    ],
    "name": "이지스",
    "key": "이지스",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
+   "market": "코스닥",
+   "filed_date": "2025-11-05",
+   "bookbuilding_from": "2025-11-27",
+   "bookbuilding_to": "2025-11-28",
+   "subscription_from": "2025-12-02",
+   "subscription_to": "2025-12-03",
+   "payment_date": "2025-12-05",
+   "listing_date": "2025-12-11",
+   "offer_price": 2000,
+   "offer_amount": 10000000000,
+   "underwriters": [
+    "유진투자증권(주)"
+   ],
+   "name": "유진스팩12호",
+   "key": "유진스팩12호",
    "sources": {
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
@@ -7213,6 +7227,28 @@
   },
   {
    "market": "코스닥",
+   "filed_date": "2025-11-04",
+   "bookbuilding_from": "2025-11-26",
+   "bookbuilding_to": "2025-11-27",
+   "subscription_from": "2025-12-01",
+   "subscription_to": "2025-12-02",
+   "payment_date": "2025-12-04",
+   "listing_date": "2025-12-12",
+   "offer_price": 2000,
+   "offer_amount": 9000000000,
+   "underwriters": [
+    "키움증권(주)"
+   ],
+   "name": "키움히어로제1호스팩",
+   "key": "키움히어로제1호스팩",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
+   "market": "코스닥",
    "filed_date": "2025-10-15",
    "bookbuilding_from": "2025-11-20",
    "bookbuilding_to": "2025-11-26",
@@ -7228,28 +7264,6 @@
    ],
    "name": "페스카로",
    "key": "페스카로",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
-   "market": "코스닥",
-   "filed_date": "2025-11-04",
-   "bookbuilding_from": "2025-11-26",
-   "bookbuilding_to": "2025-11-27",
-   "subscription_from": "2025-12-01",
-   "subscription_to": "2025-12-02",
-   "payment_date": "2025-12-04",
-   "listing_date": "2025-12-12",
-   "offer_price": 2000,
-   "offer_amount": 9000000000,
-   "underwriters": [
-    "키움증권(주)"
-   ],
-   "name": "키움히어로제1호스팩",
-   "key": "키움히어로제1호스팩",
    "sources": {
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
@@ -7324,28 +7338,6 @@
   },
   {
    "market": "코스닥",
-   "filed_date": "2025-10-22",
-   "bookbuilding_from": "2025-11-13",
-   "bookbuilding_to": "2025-11-14",
-   "subscription_from": "2025-11-19",
-   "subscription_to": "2025-11-20",
-   "payment_date": "2025-11-24",
-   "listing_date": "2025-12-01",
-   "offer_price": 2000,
-   "offer_amount": 10000000000,
-   "underwriters": [
-    "미래에셋증권 주식회사"
-   ],
-   "name": "미래에셋비전스팩9호",
-   "key": "미래에셋비전스팩9호",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
-   "market": "코스닥",
    "filed_date": "2025-10-21",
    "bookbuilding_from": "2025-11-12",
    "bookbuilding_to": "2025-11-13",
@@ -7360,6 +7352,28 @@
    ],
    "name": "삼성스팩12호",
    "key": "삼성스팩12호",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
+   "market": "코스닥",
+   "filed_date": "2025-10-22",
+   "bookbuilding_from": "2025-11-13",
+   "bookbuilding_to": "2025-11-14",
+   "subscription_from": "2025-11-19",
+   "subscription_to": "2025-11-20",
+   "payment_date": "2025-11-24",
+   "listing_date": "2025-12-01",
+   "offer_price": 2000,
+   "offer_amount": 10000000000,
+   "underwriters": [
+    "미래에셋증권 주식회사"
+   ],
+   "name": "미래에셋비전스팩9호",
+   "key": "미래에셋비전스팩9호",
    "sources": {
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
@@ -7434,28 +7448,6 @@
   },
   {
    "market": "코스닥",
-   "filed_date": "2025-09-22",
-   "bookbuilding_from": "2025-10-31",
-   "bookbuilding_to": "2025-11-06",
-   "subscription_from": "2025-11-11",
-   "subscription_to": "2025-11-12",
-   "payment_date": "2025-11-14",
-   "listing_date": "2025-11-21",
-   "offer_price": 6900,
-   "offer_amount": 30360000000,
-   "underwriters": [
-    "엔에이치투자증권(주)"
-   ],
-   "name": "비츠로넥스텍",
-   "key": "비츠로넥스텍",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
-   "market": "코스닥",
    "filed_date": "2025-10-15",
    "bookbuilding_from": "2025-11-05",
    "bookbuilding_to": "2025-11-06",
@@ -7470,6 +7462,28 @@
    ],
    "name": "비엔케이제3호스팩",
    "key": "비엔케이제3호스팩",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
+   "market": "코스닥",
+   "filed_date": "2025-09-22",
+   "bookbuilding_from": "2025-10-31",
+   "bookbuilding_to": "2025-11-06",
+   "subscription_from": "2025-11-11",
+   "subscription_to": "2025-11-12",
+   "payment_date": "2025-11-14",
+   "listing_date": "2025-11-21",
+   "offer_price": 6900,
+   "offer_amount": 30360000000,
+   "underwriters": [
+    "엔에이치투자증권(주)"
+   ],
+   "name": "비츠로넥스텍",
+   "key": "비츠로넥스텍",
    "sources": {
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
@@ -7500,6 +7514,28 @@
   },
   {
    "market": "코스닥",
+   "filed_date": "2025-09-17",
+   "bookbuilding_from": "2025-10-28",
+   "bookbuilding_to": "2025-11-03",
+   "subscription_from": "2025-11-06",
+   "subscription_to": "2025-11-07",
+   "payment_date": "2025-11-11",
+   "listing_date": "2025-11-17",
+   "offer_price": 16000,
+   "offer_amount": 32000000000,
+   "underwriters": [
+    "신영증권(주)"
+   ],
+   "name": "그린광학",
+   "key": "그린광학",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
+   "market": "코스닥",
    "filed_date": "2025-09-22",
    "bookbuilding_from": "2025-10-28",
    "bookbuilding_to": "2025-11-03",
@@ -7515,28 +7551,6 @@
    ],
    "name": "더핑크퐁컴퍼니",
    "key": "더핑크퐁컴퍼니",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
-   "market": "코스닥",
-   "filed_date": "2025-09-17",
-   "bookbuilding_from": "2025-10-28",
-   "bookbuilding_to": "2025-11-03",
-   "subscription_from": "2025-11-06",
-   "subscription_to": "2025-11-07",
-   "payment_date": "2025-11-11",
-   "listing_date": "2025-11-17",
-   "offer_price": 16000,
-   "offer_amount": 32000000000,
-   "underwriters": [
-    "신영증권(주)"
-   ],
-   "name": "그린광학",
-   "key": "그린광학",
    "sources": {
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
@@ -7766,6 +7780,28 @@
   },
   {
    "market": "코스닥",
+   "filed_date": "2025-06-30",
+   "bookbuilding_from": "2025-08-04",
+   "bookbuilding_to": "2025-08-05",
+   "subscription_from": "2025-08-11",
+   "subscription_to": "2025-08-12",
+   "payment_date": "2025-08-14",
+   "listing_date": "2025-08-21",
+   "offer_price": 2000,
+   "offer_amount": 14000000000,
+   "underwriters": [
+    "삼성증권(주)"
+   ],
+   "name": "삼성스팩10호",
+   "key": "삼성스팩10호",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
+   "market": "코스닥",
    "filed_date": "2025-06-24",
    "bookbuilding_from": "2025-07-31",
    "bookbuilding_to": "2025-08-06",
@@ -7789,28 +7825,6 @@
   },
   {
    "market": "코스닥",
-   "filed_date": "2025-06-30",
-   "bookbuilding_from": "2025-08-04",
-   "bookbuilding_to": "2025-08-05",
-   "subscription_from": "2025-08-11",
-   "subscription_to": "2025-08-12",
-   "payment_date": "2025-08-14",
-   "listing_date": "2025-08-21",
-   "offer_price": 2000,
-   "offer_amount": 14000000000,
-   "underwriters": [
-    "삼성증권(주)"
-   ],
-   "name": "삼성스팩10호",
-   "key": "삼성스팩10호",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
-   "market": "코스닥",
    "filed_date": "2025-06-25",
    "bookbuilding_from": "2025-07-28",
    "bookbuilding_to": "2025-08-01",
@@ -7825,6 +7839,28 @@
    ],
    "name": "에스엔시스",
    "key": "에스엔시스",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
+   "market": "코스닥",
+   "filed_date": "2025-06-17",
+   "bookbuilding_from": "2025-07-25",
+   "bookbuilding_to": "2025-07-31",
+   "subscription_from": "2025-08-05",
+   "subscription_to": "2025-08-06",
+   "payment_date": "2025-08-08",
+   "listing_date": "2025-08-14",
+   "offer_price": 58000,
+   "offer_amount": 52200000000,
+   "underwriters": [
+    "미래에셋증권 주식회사"
+   ],
+   "name": "지투지바이오",
+   "key": "지투지바이오",
    "sources": {
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
@@ -7870,28 +7906,6 @@
    ],
    "name": "삼양컴텍",
    "key": "삼양컴텍",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
-   "market": "코스닥",
-   "filed_date": "2025-06-17",
-   "bookbuilding_from": "2025-07-25",
-   "bookbuilding_to": "2025-07-31",
-   "subscription_from": "2025-08-05",
-   "subscription_to": "2025-08-06",
-   "payment_date": "2025-08-08",
-   "listing_date": "2025-08-14",
-   "offer_price": 58000,
-   "offer_amount": 52200000000,
-   "underwriters": [
-    "미래에셋증권 주식회사"
-   ],
-   "name": "지투지바이오",
-   "key": "지투지바이오",
    "sources": {
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
@@ -8408,6 +8422,28 @@
    "has_official": true
   },
   {
+   "market": "코스닥",
+   "filed_date": "2025-03-14",
+   "bookbuilding_from": "2025-04-22",
+   "bookbuilding_to": "2025-04-28",
+   "subscription_from": "2025-05-07",
+   "subscription_to": "2025-05-08",
+   "payment_date": "2025-05-12",
+   "listing_date": "2025-05-19",
+   "offer_price": 3600,
+   "offer_amount": 32906000000,
+   "underwriters": [
+    "한국투자증권(주)"
+   ],
+   "name": "이뮨온시아",
+   "key": "이뮨온시아",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
    "market": "유가증권",
    "filed_date": "2025-03-14",
    "bookbuilding_from": "2025-04-22",
@@ -8425,28 +8461,6 @@
    ],
    "name": "디엔솔루션즈",
    "key": "디엔솔루션즈",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
-   "market": "코스닥",
-   "filed_date": "2025-03-14",
-   "bookbuilding_from": "2025-04-22",
-   "bookbuilding_to": "2025-04-28",
-   "subscription_from": "2025-05-07",
-   "subscription_to": "2025-05-08",
-   "payment_date": "2025-05-12",
-   "listing_date": "2025-05-19",
-   "offer_price": 3600,
-   "offer_amount": 32906000000,
-   "underwriters": [
-    "한국투자증권(주)"
-   ],
-   "name": "이뮨온시아",
-   "key": "이뮨온시아",
    "sources": {
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
@@ -8632,28 +8646,6 @@
   },
   {
    "market": "코스닥",
-   "filed_date": "2025-01-17",
-   "bookbuilding_from": "2025-02-27",
-   "bookbuilding_to": "2025-03-06",
-   "subscription_from": "2025-03-11",
-   "subscription_to": "2025-03-12",
-   "payment_date": "2025-03-14",
-   "listing_date": "2025-03-21",
-   "offer_price": 15000,
-   "offer_amount": 13800000000,
-   "underwriters": [
-    "KB증권(주)"
-   ],
-   "name": "심플랫폼",
-   "key": "심플랫폼",
-   "sources": {
-    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
-   },
-   "status": "상장완료",
-   "has_official": true
-  },
-  {
-   "market": "코스닥",
    "filed_date": "2025-02-07",
    "bookbuilding_from": "2025-03-05",
    "bookbuilding_to": "2025-03-06",
@@ -8668,6 +8660,28 @@
    ],
    "name": "한화플러스제5호스팩",
    "key": "한화플러스제5호스팩",
+   "sources": {
+    "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+   },
+   "status": "상장완료",
+   "has_official": true
+  },
+  {
+   "market": "코스닥",
+   "filed_date": "2025-01-17",
+   "bookbuilding_from": "2025-02-27",
+   "bookbuilding_to": "2025-03-06",
+   "subscription_from": "2025-03-11",
+   "subscription_to": "2025-03-12",
+   "payment_date": "2025-03-14",
+   "listing_date": "2025-03-21",
+   "offer_price": 15000,
+   "offer_amount": 13800000000,
+   "underwriters": [
+    "KB증권(주)"
+   ],
+   "name": "심플랫폼",
+   "key": "심플랫폼",
    "sources": {
     "kind": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
    },
